@@ -1,2 +1,25 @@
-# Weather-Forecast-Web-App
-Weather Forecast Web Application built using Python Flask and OpenWeatherMap API. Provides real-time weather information, temperature, weather conditions, and 5-day forecast for any city.
+# Weather Forecast Web App
+
+## Overview
+A Weather Forecast Web Application built using Python Flask and OpenWeatherMap API.
+
+## Features
+- Search weather by city
+- Current temperature
+- Weather description
+- Weather icons
+- 5-day weather forecast
+- Auto location support
+- Responsive UI
+
+## Technologies Used
+- Python
+- Flask
+- HTML
+- CSS
+- OpenWeatherMap API
+
+## Installation
+
+```bash
+pip install flask requests
